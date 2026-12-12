@@ -16,7 +16,10 @@
       "category": "AGENTIC AI / INFORMATION RETRIEVAL",
       "title": "MA-Rank",
       "subtitle": "Resume screening & skill mining",
-      "description": ["Five agents. A shared skill graph.", "Explainable candidate rankings."],
+      "description": [
+        "Five agents. A shared skill graph.",
+        "Explainable candidate rankings."
+      ],
       "stack": "LangGraph / Neo4j / Streamlit",
       "metric": "0.80",
       "metric_label": "Precision@10",
@@ -31,7 +34,10 @@
       "category": "DATABASES / PERFORMANCE EXPERIMENTS",
       "title": "IndexMaxxer",
       "subtitle": "Database workload & index advice",
-      "description": ["Query plans, hypothetical indexes,", "and measured performance tradeoffs."],
+      "description": [
+        "Query plans, hypothetical indexes,",
+        "and measured performance tradeoffs."
+      ],
       "stack": "Python / PostgreSQL / HypoPG",
       "metric": "29.2%",
       "metric_label": "less measured read time",
@@ -46,7 +52,10 @@
       "category": "ANALYTICS / LLM APPLICATIONS",
       "title": "AI Data Analyst",
       "subtitle": "Ask a question. Inspect the answer.",
-      "description": ["CSV profiling, natural-language SQL,", "and charts with visible queries."],
+      "description": [
+        "CSV profiling, natural-language SQL,",
+        "and charts with visible queries."
+      ],
       "stack": "Python / Gemini / Flask / SQLite",
       "metric": "CSV → SQL",
       "metric_label": "conversational analysis",
@@ -61,7 +70,10 @@
       "category": "STATISTICS / GEOSPATIAL ANALYSIS",
       "title": "Arizona Energy",
       "subtitle": "Urban vs. rural energy intensity",
-      "description": ["County-level data, statistical tests,", "regression, and choropleth maps."],
+      "description": [
+        "County-level data, statistical tests,",
+        "regression, and choropleth maps."
+      ],
       "stack": "Pandas / Statsmodels / GeoPandas",
       "metric": "15",
       "metric_label": "Arizona counties",
@@ -69,6 +81,25 @@
       "url": "https://github.com/01Priyanshu/Urban-vs.-Rural-Energy-Intensity-and-Efficiency",
       "alt": "Urban vs. Rural Energy Intensity Analysis: prepared NREL and USDA data for 15 Arizona counties, engineered per-capita metrics and compared patterns with statistical tests, OLS and maps.",
       "notes": "Prepared NREL and USDA data across **15 Arizona counties**, engineered per-capita metrics and urban–rural classifications, and explored differences using two-sample tests, OLS regression, and choropleth maps."
+    },
+    {
+      "slug": "mmr",
+      "number": "05",
+      "wide": true,
+      "category": "RESEARCH / MULTIMODAL INFORMATION RETRIEVAL",
+      "title": "MMR / Multimodal Retrieval",
+      "subtitle": "Reasoning-intensive vision-language query rewriting",
+      "description": [
+        "Evidence-anchor guardrails for 3B and 7B rewriters.",
+        "Automated tests, comparison scripts, and retrieval evaluation."
+      ],
+      "stack": "Python / Vision-language models / Information retrieval",
+      "metric": "nDCG@10",
+      "metric_label": "MRMR retrieval evaluation",
+      "metric_note": "Evidence preservation + reproducible comparisons",
+      "url": "https://github.com/HectorHernandez1/CSE576-project",
+      "alt": "MMR / MM-RQR: team research on multimodal query rewriting and retrieval. Implemented and evaluated an evidence-anchor guardrail for 3B and 7B rewriters, with automated tests and comparison scripts. Evaluated with nDCG@10 on MRMR.",
+      "notes": "Contributed to **MM-RQR**, a team research project on multimodal query rewriting with a fixed retriever. Implemented and evaluated an **evidence-anchor guardrail** for 3B and 7B rewriters, added automated tests and comparison scripts, and investigated lost names, rare terms, and numeric details. Evaluated guard settings on **88 MRMR Design and 80 Traffic queries** using nDCG@10. The full guard preserved original-query results through fallback; it did not demonstrate a retrieval improvement."
     }
   ]
 }
