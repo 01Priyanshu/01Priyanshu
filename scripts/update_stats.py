@@ -196,18 +196,49 @@ def activity_svg(days):
                f"{sum(days.values())} GitHub contributions across 365 days from {first} to {TODAY}. Contribution counts do not measure code quality or hours worked.")
 
 
+def weekly_svg(days):
+    sunday = TODAY - dt.timedelta(days=(TODAY.weekday()+1)%7)
+    starts = [sunday-dt.timedelta(weeks=i) for i in range(25,-1,-1)]
+    counts = [sum(days.get(str(start+dt.timedelta(days=d)),0) for d in range(7))
+              for start in starts]
+    peak = max(counts,default=0) or 1
+    left,right,top,bottom = 72,1140,87,206
+    pts = [(left+i*(right-left)/25,bottom-c*(bottom-top)/peak)
+           for i,c in enumerate(counts)]
+    path = 'M'+' L'.join(f'{x:.2f} {y:.2f}' for x,y in pts)
+    area = path+f' L{right} {bottom} L{left} {bottom} Z'
+    b = label(36,38,"PULSE / WEEKLY CONTRIBUTIONS",TEAL)
+    b += label(1164,38,str(TODAY)+" UTC",MUTED,11,"end")
+    for value in [0,round(peak/2),peak]:
+        y = bottom-value*(bottom-top)/peak
+        b += line(left,y,right,y,LINE,extra='stroke-dasharray="2 6"')
+        b += text(left-15,y+4,value,12,MUTED,MONO,anchor="end")
+    b += f'<path d="{area}" fill="{TEAL}" fill-opacity=".08"/>'
+    b += f'<path d="{path}" fill="none" stroke="{TEAL}" stroke-width="2.5" stroke-linejoin="round"/>'
+    for x,y in pts:
+        b += f'<circle cx="{x:.2f}" cy="{y:.2f}" r="2.8" fill="{TEAL}"/>'
+    b += f'<g class="motion"><circle r="6" fill="{AMBER}" stroke="{WHITE}" stroke-width="1.5"><animateMotion path="{path}" dur="14s" repeatCount="indefinite"/></circle></g>'
+    b += text(left,235,starts[0].strftime('%b %d'),12,MUTED,MONO)
+    b += text(right,235,TODAY.strftime('%b %d'),12,MUTED,MONO,anchor="end")
+    b += text(36,270,f'{sum(counts):,} contributions / last 26 weeks',15,WHITE,MONO)
+    b += text(1164,270,'Current week is partial',13,MUTED,MONO,anchor="end")
+    return svg(1200,292,f"Weekly GitHub contributions for {USER}",b,
+               f"Real weekly GitHub contribution counts across 26 calendar weeks. Total {sum(counts)}. The current week is partial; movement follows the plotted counts.")
+
+
 def main():
     user,repos=public_profile()
     days=calendar()
     # Fetch and validate every source before replacing either existing SVG.
-    contents={"github-stats.svg":stats_svg(user,repos,days),"activity.svg":activity_svg(days)}
+    contents={"github-stats.svg":stats_svg(user,repos,days),
+              "activity.svg":activity_svg(days),"activity-wave.svg":weekly_svg(days)}
     target=ROOT/"assets"
     target.mkdir(exist_ok=True)
     for name,value in contents.items():
         tmp=target/(name+".tmp")
         tmp.write_text(value,encoding="utf-8")
         tmp.replace(target/name)
-    print(f"Updated two cards from real GitHub data ({len(days)} calendar days).")
+    print(f"Updated three cards from real GitHub data ({len(days)} calendar days).")
 
 
 if __name__=="__main__":main()
