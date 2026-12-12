@@ -52,7 +52,8 @@ def svg(width, height, title, body, description=""):
  @keyframes pulse {{ 0%,100% {{opacity:.3; transform:scale(.94)}} 50% {{opacity:.8; transform:scale(1.04)}} }}
  @keyframes trace {{ to {{stroke-dashoffset:-220}} }}
  @keyframes breathe {{ 0%,100% {{opacity:.5}} 50% {{opacity:1}} }}
- @media (prefers-reduced-motion:reduce) {{ .pulse,.trace,.breathe {{animation:none!important}} }}
+ .still {{display:none}}
+ @media (prefers-reduced-motion:reduce) {{ .pulse,.trace,.breathe {{animation:none!important}} .motion {{display:none}} .still {{display:inline}} }}
 </style>
 {rect(.5,.5,width-1,height-1,'url(#bg)',LINE,20)}
 {body}
