@@ -47,7 +47,7 @@ Measurements describe the stated evaluation or workload; results can vary across
 
 ### Research & exploration
 
-**Multimodal Reasoning-Intensive Retrieval (MMR)** · Contributed to evaluating vision-language query rewriting on MRMR and MM-BRIGHT using nDCG@10. Implemented an **evidence-anchor guardrail**, automated tests, and comparison scripts to investigate lost query details and support reproducible evaluation.
+**[Multimodal Reasoning-Intensive Retrieval (MMR / MM-RQR)](https://github.com/HectorHernandez1/CSE576-project)** · Team research on vision-language query rewriting with a fixed retriever, evaluated on **MRMR using nDCG@10**. My work focused on an **evidence-anchor guardrail** for 3B and 7B rewriters, automated tests, and comparison scripts to investigate lost query details and support reproducible evaluation.
 
 ### Analytics in practice
 
