@@ -24,7 +24,9 @@ python3 scripts/generate_profile.py
 
 The intro, research, analytics table, experience artwork and toolkit text are in `scripts/generate_profile.py`. The README is generated, so edits made directly to it will be replaced by the next refresh. To stop generating it automatically, remove that step from the workflow and manage the README yourself.
 
-The design colors and shared SVG helpers are in `scripts/design.py`. The graphics use native SVG/CSS animation, with visible static defaults and a reduced-motion rule. They do not run JavaScript or load remote fonts. GitHub can cache images; an update may take time to appear.
+The design colors and shared SVG helpers are in `scripts/design.py`. The banner uses a moving amber signal and rotating teal arc; the status strip cycles through three typing lines. The weekly activity chart has a moving marker following real contribution counts. These use native SVG/CSS animation, with visible static defaults and a reduced-motion rule. They do not run JavaScript or load remote fonts. GitHub can cache images; an update may take time to appear.
+
+The contribution snake is generated with [Platane/snk](https://github.com/Platane/snk), pinned to a v3 commit. It uses the real GitHub contribution calendar, with an amber snake and teal squares. A separate job with read-only repository permissions generates the snake; the refresh job adds that image to the committed artwork. Both refresh daily. A PNG preview is a still image and cannot show these animations. Browser or system reduced-motion preferences can limit animations.
 
 ## Real GitHub data
 
