@@ -35,12 +35,40 @@ def hero(p):
     b += f'<polyline class="trace" points="{points}" fill="none" stroke="{WHITE}" stroke-width="1.3" opacity=".6"/>'
     for x,y,c in [(830,246,TEAL),(903,198,TEAL),(982,158,AMBER),(1063,135,AMBER)]:
         b += f'<circle cx="{x}" cy="{y}" r="5" fill="{NAVY}" stroke="{c}" stroke-width="2"/>'
+    path = "M785 268 L830 246 L863 263 L903 198 L944 222 L982 158 L1021 180 L1063 135 L1127 155"
+    b += (f'<g class="motion"><circle r="7" fill="{AMBER}" stroke="{WHITE}" stroke-width="1.5">'
+          f'<animateMotion path="{path}" dur="6s" repeatCount="indefinite"/></circle>'
+          f'<circle cx="970" cy="215" r="150" fill="none" stroke="{TEAL}" stroke-width="2" stroke-dasharray="65 878">'
+          '<animateTransform attributeName="transform" type="rotate" from="0 970 215" to="360 970 215" dur="12s" repeatCount="indefinite"/></circle></g>')
     b += label(970, 355, "ASK / BUILD / EVALUATE", MUTED, 11, "middle")
     b += rect(1034,380,124,27,NAVY,LINE,13)
     b += f'<circle class="breathe" cx="1049" cy="393.5" r="3" fill="{TEAL}"/>'
     b += label(1061,397,"LET'S BUILD",TEAL,9)
     return svg(1200,440,"Priyanshu Patra — Data Science & Applied ML",b,
                "M.S. Data Science, Analytics & Engineering at Arizona State University. Tempe, Arizona. Expected graduation May 2027. Abstract animated signal artwork.")
+
+
+def typing_line():
+    phrases = ["Exploring data. Testing ideas.",
+               "Building with Python and SQL.",
+               "Evaluating models and retrieval."]
+    b = text(36,55,">",26,TEAL,MONO,weight=600)
+    b += '<defs><clipPath id="type-clip"><rect x="84" y="22" width="850" height="44"><animate attributeName="width" values="0;850;850;0;0;850;850;0;0;850;850;0;0" keyTimes="0;.10;.24;.30;.333;.433;.573;.633;.666;.766;.906;.966;1" dur="18s" repeatCount="indefinite"/></rect></clipPath></defs>'
+    visibility = [
+        ("1;1;0;0", "0;.30;.333;1"),
+        ("0;0;1;1;0;0", "0;.333;.334;.633;.666;1"),
+        ("0;0;1;1;0", "0;.666;.667;.966;1")]
+    b += '<g class="motion" clip-path="url(#type-clip)">'
+    for i,phrase in enumerate(phrases):
+        values,times = visibility[i]
+        b += f'<g opacity="{1 if i==0 else 0}">'
+        b += text(84,55,phrase,24,WHITE,MONO)
+        b += f'<animate attributeName="opacity" values="{values}" keyTimes="{times}" calcMode="discrete" dur="18s" repeatCount="indefinite"/></g>'
+    b += '</g>'
+    b += '<g class="still">'+text(84,55,phrases[0],24,WHITE,MONO)+'</g>'
+    b += label(1164,51,"ALWAYS CURIOUS",MUTED,11,"end")
+    return svg(1200,84,"Exploring data, building software, evaluating models",b,
+               "Animated typing line: Exploring data. Testing ideas. Building with Python and SQL. Evaluating models and retrieval.")
 
 
 def project(p):
@@ -135,6 +163,8 @@ def readme(p):
   <img src="assets/hero.svg" width="100%" alt="Priyanshu Patra — Data science, applied ML, and clear decisions. M.S. Data Science, Analytics &amp; Engineering at Arizona State University; expected May 2027." />
 </p>
 
+<img src="assets/signal.svg" width="100%" alt="Exploring data. Testing ideas. Building with Python and SQL. Evaluating models and retrieval." />
+
 <p align="center">
   <a href="{p["portfolio"]}"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
   <a href="{p["linkedin"]}"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp;
@@ -191,7 +221,13 @@ Alongside my graduate work, I support students as an **Instructional Assistant f
 
 <img src="assets/github-stats.svg" width="100%" alt="GitHub public profile snapshot: public repositories, primary languages and contributions in the last 365 days. Language distribution counts repositories by their primary language." />
 
+<img src="assets/activity-wave.svg" width="100%" alt="Animated weekly contribution chart, generated from actual GitHub calendar counts over the last 26 weeks. The current week is partial." />
+
 <img src="assets/activity.svg" width="100%" alt="GitHub contribution calendar for the trailing year. Counts reflect GitHub's calendar and do not measure code quality or hours worked." />
+
+### Contribution snake
+
+<img src="assets/contribution-snake.svg" width="100%" alt="An animated amber snake eats the teal squares in my real GitHub contribution grid." />
 
 <p><sub>Generated from public GitHub data. Scheduled to refresh daily; the snapshot date is printed on each card.</sub></p>
 
@@ -204,7 +240,7 @@ Alongside my graduate work, I support students as an **Instructional Assistant f
 def main():
     p = json.loads((ROOT / "profile.json").read_text(encoding="utf-8"))
     ASSETS.mkdir(exist_ok=True)
-    outputs = {"hero.svg": hero(p), "toolkit.svg":toolkit(),
+    outputs = {"hero.svg": hero(p), "signal.svg":typing_line(), "toolkit.svg":toolkit(),
                "journey.svg":experience(), "connect.svg":footer(p)}
     outputs.update({q["slug"]+".svg": wide_project(q) if q.get("wide") else project(q)
                     for q in p["projects"]})
