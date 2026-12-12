@@ -16,7 +16,7 @@ If uploading through GitHub's web interface, upload the **contents of the extrac
 
 ## Edit your content
 
-`profile.json` holds your name, links, graduation information, and the four featured projects. Edit these values, then run:
+`profile.json` holds your name, links, graduation information, and the featured projects. Edit these values, then run:
 
 ```sh
 python3 scripts/generate_profile.py
@@ -47,4 +47,4 @@ The workflow grants `contents: write` so it can commit generated artwork to this
 
 MA-Rank's `0.80` Precision@10 result is a **team-level, single-job evaluation** against BM25's `0.50`. IndexMaxxer's `29.2%` read-time reduction and `63.7%` cost reduction are from its HypoPG comparison on the tested workload; optimizer costs are not execution times. The project notes preserve those distinctions.
 
-Your multimodal retrieval contribution is described separately because a public repository URL has not been verified. Add a direct link when one is available.
+The MMR / MM-RQR card links to the shared team repository. Your contribution focuses on the evidence-anchor guardrail, tests, comparison scripts, and MRMR retrieval evaluation. The full guard preserved the original-query results through fallback; it did not demonstrate a retrieval improvement. MM-BRIGHT was used for training-data deduplication, and the planned MM-BRIGHT evaluation was not completed.
