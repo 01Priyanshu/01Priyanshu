@@ -3,6 +3,8 @@
   <img src="assets/hero.svg" width="100%" alt="Priyanshu Patra — Data science, applied ML, and clear decisions. M.S. Data Science, Analytics &amp; Engineering at Arizona State University; expected May 2027." />
 </p>
 
+<img src="assets/signal.svg" width="100%" alt="Exploring data. Testing ideas. Building with Python and SQL. Evaluating models and retrieval." />
+
 <p align="center">
   <a href="https://01priyanshu.github.io/Priyanshu-Patra/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/priyanshu-patra-01gg/"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp;
@@ -75,7 +77,13 @@ Alongside my graduate work, I support students as an **Instructional Assistant f
 
 <img src="assets/github-stats.svg" width="100%" alt="GitHub public profile snapshot: public repositories, primary languages and contributions in the last 365 days. Language distribution counts repositories by their primary language." />
 
+<img src="assets/activity-wave.svg" width="100%" alt="Animated weekly contribution chart, generated from actual GitHub calendar counts over the last 26 weeks. The current week is partial." />
+
 <img src="assets/activity.svg" width="100%" alt="GitHub contribution calendar for the trailing year. Counts reflect GitHub's calendar and do not measure code quality or hours worked." />
+
+### Contribution snake
+
+<img src="assets/contribution-snake.svg" width="100%" alt="An animated amber snake eats the teal squares in my real GitHub contribution grid." />
 
 <p><sub>Generated from public GitHub data. Scheduled to refresh daily; the snapshot date is printed on each card.</sub></p>
 
