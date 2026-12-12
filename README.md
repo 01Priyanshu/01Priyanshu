@@ -28,6 +28,7 @@ I like work where I can ask a useful question, build something, and check whethe
 <td width="50%"><a href="https://github.com/01Priyanshu/ai-data-analyst-agent"><img src="assets/analyst-agent.svg" width="100%" alt="AI Data Analyst Agent: a Flask app for CSV uploads, Pandas data profiling, Gemini-generated SQLite queries and Matplotlib charts, with SQL shown alongside responses." /></a></td>
 <td width="50%"><a href="https://github.com/01Priyanshu/Urban-vs.-Rural-Energy-Intensity-and-Efficiency"><img src="assets/energy-analysis.svg" width="100%" alt="Urban vs. Rural Energy Intensity Analysis: prepared NREL and USDA data for 15 Arizona counties, engineered per-capita metrics and compared patterns with statistical tests, OLS and maps." /></a></td>
 </tr>
+<tr><td colspan="2"><a href="https://github.com/HectorHernandez1/CSE576-project"><img src="assets/mmr.svg" width="100%" alt="MMR / MM-RQR: team research on multimodal query rewriting and retrieval. Implemented and evaluated an evidence-anchor guardrail for 3B and 7B rewriters, with automated tests and comparison scripts. Evaluated with nDCG@10 on MRMR." /></a></td></tr>
 </table>
 
 <details>
@@ -40,6 +41,8 @@ I like work where I can ask a useful question, build something, and check whethe
 **[AI Data Analyst](https://github.com/01Priyanshu/ai-data-analyst-agent)** — Built a Flask app for CSV uploads and conversational exploration. Used Pandas for data profiling, Gemini for SQL generation, SQLite for querying, and Matplotlib for charts; displayed SQL alongside responses for review.
 
 **[Arizona Energy](https://github.com/01Priyanshu/Urban-vs.-Rural-Energy-Intensity-and-Efficiency)** — Prepared NREL and USDA data across **15 Arizona counties**, engineered per-capita metrics and urban–rural classifications, and explored differences using two-sample tests, OLS regression, and choropleth maps.
+
+**[MMR / Multimodal Retrieval](https://github.com/HectorHernandez1/CSE576-project)** — Contributed to **MM-RQR**, a team research project on multimodal query rewriting with a fixed retriever. Implemented and evaluated an **evidence-anchor guardrail** for 3B and 7B rewriters, added automated tests and comparison scripts, and investigated lost names, rare terms, and numeric details. Evaluated guard settings on **88 MRMR Design and 80 Traffic queries** using nDCG@10. The full guard preserved original-query results through fallback; it did not demonstrate a retrieval improvement.
 
 Measurements describe the stated evaluation or workload; results can vary across tasks, data, and machines.
 
