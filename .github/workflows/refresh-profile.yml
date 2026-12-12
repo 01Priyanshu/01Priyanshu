@@ -12,16 +12,39 @@ on:
       - '.github/workflows/refresh-profile.yml'
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: profile-artwork
   cancel-in-progress: false
 
 jobs:
-  refresh:
+  snake:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - name: Generate animated contribution snake
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/contribution-snake.svg?color_snake=#f2b76b&color_dots=#172b3c,#1c625e,#268e7d,#3dbaa1,#56e0c2
+      - name: Save snake artwork
+        uses: actions/upload-artifact@v4
+        with:
+          name: contribution-snake
+          path: dist/contribution-snake.svg
+          retention-days: 1
+          if-no-files-found: error
+
+  refresh:
+    needs: snake
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
     steps:
       - name: Check out profile
         uses: actions/checkout@v4
@@ -34,6 +57,11 @@ jobs:
         run: python3 scripts/update_stats.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Add animated snake artwork
+        uses: actions/download-artifact@v4
+        with:
+          name: contribution-snake
+          path: assets
       - name: Commit changed artwork
         shell: bash
         run: |
