@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="233" viewBox="0 0 1200 233" role="img" aria-labelledby="title desc">
+<title id="title">Data science toolkit</title><desc id="desc">Data science toolkit</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102338"/><stop offset="1" stop-color="#091320"/></linearGradient>
+ <linearGradient id="signal" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#56e0c2"/><stop offset="1" stop-color="#f2b76b"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#56e0c2" stop-opacity=".12"/><stop offset="1" stop-color="#56e0c2" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#25384a" stroke-opacity=".32" stroke-width=".7"/></pattern>
+</defs>
+<style>
+ .pulse { animation: pulse 4s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
+ .trace { stroke-dasharray: 9 13; animation: trace 14s linear infinite; }
+ .breathe { animation: breathe 5s ease-in-out infinite; }
+ @keyframes pulse { 0%,100% {opacity:.3; transform:scale(.94)} 50% {opacity:.8; transform:scale(1.04)} }
+ @keyframes trace { to {stroke-dashoffset:-220} }
+ @keyframes breathe { 0%,100% {opacity:.5} 50% {opacity:1} }
+ @media (prefers-reduced-motion:reduce) { .pulse,.trace,.breathe {animation:none!important} }
+</style>
+<rect x="0.5" y="0.5" width="1199" height="232" rx="20" fill="url(#bg)" stroke="#25384a" />
+<text x="36" y="37" fill="#56e0c2" font-size="12" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-weight="400" text-anchor="start" letter-spacing="1.4">TOOLKIT / CHOOSE THE TOOL FOR THE QUESTION</text><text x="36" y="87" fill="#f2b76b" font-size="12" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-weight="400" text-anchor="start" letter-spacing="1.4">01 / ANALYZE</text><text x="36" y="123" fill="#f0f5fa" font-size="19" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="400" text-anchor="start" >Python · SQL · Pandas</text><text x="36" y="155" fill="#f0f5fa" font-size="19" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="400" text-anchor="start" >NumPy · Statsmodels</text><text x="36" y="187" fill="#f0f5fa" font-size="19" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="400" text-anchor="start" >Power BI · Tableau · Excel</text><text x="430" y="87" fill="#f2b76b" font-size="12" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-weight="400" text-anchor="start" letter-spacing="1.4">02 / MODEL</text><text x="430" y="123" fill="#f0f5fa" font-size="19" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="400" text-anchor="start" >Scikit-learn · PyTorch</text><text x="430" y="155" fill="#f0f5fa" font-size="19" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="400" text-anchor="start" >NLP · Information retrieval</text><text x="430" y="187" fill="#f0f5fa" font-size="19" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="400" text-anchor="start" >LangGraph · Model evaluation</text><text x="824" y="87" fill="#f2b76b" font-size="12" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-weight="400" text-anchor="start" letter-spacing="1.4">03 / BUILD</text><text x="824" y="123" fill="#f0f5fa" font-size="19" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="400" text-anchor="start" >PostgreSQL · Neo4j</text><text x="824" y="155" fill="#f0f5fa" font-size="19" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="400" text-anchor="start" >Flask · FastAPI · Streamlit</text><text x="824" y="187" fill="#f0f5fa" font-size="19" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="400" text-anchor="start" >Docker · Git · Cloud tools</text><line x1="410" y1="70" x2="410" y2="200" stroke="#25384a" /><line x1="804" y1="70" x2="804" y2="200" stroke="#25384a" />
+</svg>
