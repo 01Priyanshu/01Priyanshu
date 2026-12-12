@@ -13,7 +13,8 @@
  @keyframes pulse { 0%,100% {opacity:.3; transform:scale(.94)} 50% {opacity:.8; transform:scale(1.04)} }
  @keyframes trace { to {stroke-dashoffset:-220} }
  @keyframes breathe { 0%,100% {opacity:.5} 50% {opacity:1} }
- @media (prefers-reduced-motion:reduce) { .pulse,.trace,.breathe {animation:none!important} }
+ .still {display:none}
+ @media (prefers-reduced-motion:reduce) { .pulse,.trace,.breathe {animation:none!important} .motion {display:none} .still {display:inline} }
 </style>
 <rect x="0.5" y="0.5" width="1199" height="193" rx="20" fill="url(#bg)" stroke="#25384a" />
 <text x="36" y="37" fill="#56e0c2" font-size="12" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-weight="400" text-anchor="start" letter-spacing="1.4">NEXT / LET&#x27;S MAKE SOMETHING USEFUL</text><text x="36" y="92" fill="#f0f5fa" font-size="32" font-family="Georgia, 'Times New Roman', serif" font-weight="400" text-anchor="start" font-style="italic">Good questions. Careful experiments. Useful software.</text><text x="36" y="131" fill="#a8bacb" font-size="21" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="400" text-anchor="start" >Open to data science, analytics, BI, and ML opportunities.</text><text x="1164" y="170" fill="#748a9e" font-size="11" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-weight="400" text-anchor="end" letter-spacing="1.4">01Priyanshu / SIGNAL</text>
