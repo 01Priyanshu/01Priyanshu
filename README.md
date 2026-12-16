@@ -13,7 +13,7 @@
 
 ### Hi, I'm Priyanshu.
 
-I'm pursuing my **M.S. in Data Science, Analytics & Engineering at Arizona State University **, with a concentration in Computing & Decision Analytics. I work across data analysis, statistical modeling, applied machine learning, and information retrieval.
+I'm pursuing my **M.S. in Data Science, Analytics & Engineering at Arizona State University, with a concentration in Computing & Decision Analytics. I work across data analysis, statistical modeling, applied machine learning, and information retrieval.
 
 I like work where I can ask a useful question, build something, and check whether it actually helps. That has taken me from county-level energy analysis and business dashboards to multi-agent ranking systems and database performance experiments.
 
