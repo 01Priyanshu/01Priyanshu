@@ -245,8 +245,8 @@ def main():
     outputs.update({q["slug"]+".svg": wide_project(q) if q.get("wide") else project(q)
                     for q in p["projects"]})
     for name,content in outputs.items(): (ASSETS/name).write_text(content,encoding="utf-8")
-    (ROOT/"README.md").write_text(readme(p),encoding="utf-8")
-    print(f"Generated README.md and {len(outputs)} original SVG assets.")
+    # Preserve the manually maintained README.
+    print(f"Generated {len(outputs)} original SVG assets.")
 
 
 if __name__ == "__main__": main()
