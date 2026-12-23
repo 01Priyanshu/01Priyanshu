@@ -193,25 +193,15 @@ Contributed to query performance benchmarking, index evaluation and analytical v
 ## Developer Analytics Dashboard
 
 <p align="center">
-  <img src="assets/github-stats.svg" width="100%" alt="GitHub profile statistics"/>
+  <img src="assets/contribution-skyline.svg" width="100%" alt="Animated 3D contribution skyline"/>
 </p>
 
 <p align="center">
-  <img src="assets/activity-wave.svg" width="100%" alt="Animated weekly development activity"/>
+  <img src="assets/github-stats.svg" width="100%" alt="GitHub statistics"/>
 </p>
 
 <p align="center">
-  <img src="assets/activity.svg" width="100%" alt="GitHub contribution heatmap"/>
+  <img src="assets/activity-wave.svg" width="100%" alt="Animated weekly contribution trends"/>
 </p>
 
-<sub>Developer activity visualizations are generated from GitHub contribution data and scheduled to refresh daily.</sub>
-
----
-
-<a href="https://01priyanshu.github.io/Priyanshu-Patra/">
-  <img src="assets/connect.svg" width="100%" alt="Let's connect" />
-</a>
-
-<p align="center">
-  <strong>Turning complex data into reliable insights.</strong>
-</p>
+<sub>Custom analytics visualizations powered by real GitHub data, automatically refreshed daily using Python and GitHub Actions.</sub>
