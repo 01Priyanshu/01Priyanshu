@@ -17,7 +17,7 @@
  @media (prefers-reduced-motion:reduce) { .pulse,.trace,.breathe {animation:none!important} .motion {display:none} .still {display:inline} }
 </style>
 <rect x="0.5" y="0.5" width="1199" height="504" rx="20" fill="url(#bg)" stroke="#25384a" />
-<text x="36" y="38" fill="#56e0c2" font-size="12" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-weight="400" text-anchor="start" letter-spacing="1.4">SIGNAL / CONTRIBUTION SKYLINE</text><text x="1164" y="38" fill="#a8bacb" font-size="11" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-weight="400" text-anchor="end" letter-spacing="1.4">2026-12-27 UTC</text><text x="36" y="92" fill="#f0f5fa" font-size="34" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="500" text-anchor="start" >2,175</text><text x="36" y="117" fill="#a8bacb" font-size="10" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-weight="400" text-anchor="start" letter-spacing="1.4">TOTAL CONTRIBUTIONS</text><text x="430" y="92" fill="#f0f5fa" font-size="34" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="500" text-anchor="start" >338</text><text x="430" y="117" fill="#a8bacb" font-size="10" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-weight="400" text-anchor="start" letter-spacing="1.4">ACTIVE DAYS</text><text x="824" y="92" fill="#f0f5fa" font-size="34" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="500" text-anchor="start" >88</text><text x="824" y="117" fill="#a8bacb" font-size="10" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-weight="400" text-anchor="start" letter-spacing="1.4">PEAK DAILY CONTRIBUTIONS</text><line x1="36" y1="137" x2="1164" y2="137" stroke="#25384a" />
+<text x="36" y="38" fill="#56e0c2" font-size="12" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-weight="400" text-anchor="start" letter-spacing="1.4">SIGNAL / CONTRIBUTION SKYLINE</text><text x="1164" y="38" fill="#a8bacb" font-size="11" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-weight="400" text-anchor="end" letter-spacing="1.4">2026-12-28 UTC</text><text x="36" y="92" fill="#f0f5fa" font-size="34" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="500" text-anchor="start" >2,175</text><text x="36" y="117" fill="#a8bacb" font-size="10" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-weight="400" text-anchor="start" letter-spacing="1.4">TOTAL CONTRIBUTIONS</text><text x="430" y="92" fill="#f0f5fa" font-size="34" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="500" text-anchor="start" >338</text><text x="430" y="117" fill="#a8bacb" font-size="10" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-weight="400" text-anchor="start" letter-spacing="1.4">ACTIVE DAYS</text><text x="824" y="92" fill="#f0f5fa" font-size="34" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="500" text-anchor="start" >88</text><text x="824" y="117" fill="#a8bacb" font-size="10" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-weight="400" text-anchor="start" letter-spacing="1.4">PEAK DAILY CONTRIBUTIONS</text><line x1="36" y1="137" x2="1164" y2="137" stroke="#25384a" />
         <g>
             <title>2026-12-27: 0 contributions</title>
 
@@ -378,6 +378,34 @@
                         821,303
                         832,303
                         826,307"
+                fill="#25384a"
+            />
+        </g>
+        
+        <g>
+            <title>2026-12-28: 0 contributions</title>
+
+            <polygon
+                points="1056,307
+                        1067,307
+                        1067,310
+                        1056,310"
+                fill="#172b3c"
+            />
+
+            <polygon
+                points="1067,307
+                        1073,303
+                        1073,306
+                        1067,310"
+                fill="#102338"
+            />
+
+            <polygon
+                points="1056,307
+                        1062,303
+                        1073,303
+                        1067,307"
                 fill="#25384a"
             />
         </g>
@@ -3839,34 +3867,6 @@
                         1055,332.15909090909093
                         1049,336.15909090909093"
                 fill="#56e0c2"
-            />
-        </g>
-        
-        <g>
-            <title>2025-12-28: 0 contributions</title>
-
-            <polygon
-                points="55,347
-                        66,347
-                        66,350
-                        55,350"
-                fill="#172b3c"
-            />
-
-            <polygon
-                points="66,347
-                        72,343
-                        72,346
-                        66,350"
-                fill="#102338"
-            />
-
-            <polygon
-                points="55,347
-                        61,343
-                        72,343
-                        66,347"
-                fill="#25384a"
             />
         </g>
         
@@ -10253,5 +10253,5 @@
                 fill="#25384a"
             />
         </g>
-        <line x1="36" y1="445" x2="1164" y2="445" stroke="#25384a" /><text x="36" y="476" fill="#a8bacb" font-size="14" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="400" text-anchor="start" >Dec 28, 2025 — Dec 27, 2026</text><text x="1164" y="476" fill="#a8bacb" font-size="10" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-weight="400" text-anchor="end" letter-spacing="1.4">HEIGHT / DAILY CONTRIBUTIONS</text>
+        <line x1="36" y1="445" x2="1164" y2="445" stroke="#25384a" /><text x="36" y="476" fill="#a8bacb" font-size="14" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="400" text-anchor="start" >Dec 29, 2025 — Dec 28, 2026</text><text x="1164" y="476" fill="#a8bacb" font-size="10" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-weight="400" text-anchor="end" letter-spacing="1.4">HEIGHT / DAILY CONTRIBUTIONS</text>
 </svg>
